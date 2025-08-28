@@ -1,0 +1,36 @@
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# IntelliJ / Android Studio files
+.idea/
+*.iml
+
+# Log files
+*.log
+
+# Generated files
+captures/
+outputs/
+generated/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Keystore files (security reason)
+*.jks
+*.keystore
+
+# Android specific
+app/release/
+app/debug/
+
+# Misc
+*.class
+*.apk
+*.ap_
